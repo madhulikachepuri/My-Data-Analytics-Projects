@@ -1,0 +1,63 @@
+# Task 2: Creating Charts in Excel
+
+## 📌 Problem Statement
+Visualize regional sales data using different chart types in Excel to understand comparisons, proportions, and monthly trends.
+
+---
+
+## 📊 Dataset
+Monthly sales data (Jan–Jun) across three regions: **North, South, East**.  
+
+| Month | North | South | East |
+|-------|-------|-------|------|
+| Jan   | 1200  | 900   | 600  |
+| Feb   | 1500  | 1100  | 700  |
+| Mar   | 1700  | 1300  | 900  |
+| Apr   | 1600  | 1200  | 800  |
+| May   | 1800  | 1400  | 1000 |
+| Jun   | 2000  | 1500  | 1200 |
+| **Total** | **9800** | **7400** | **5200** |
+
+---
+
+## 🛠️ Tools Used
+- Microsoft Excel (Column, Pie, Line Charts)
+
+---
+
+## 🔎 Process
+1. Entered dataset into Excel (Months vs Regions).  
+2. Created three types of charts:  
+   - **Column Chart** → Compare total sales by region.  
+   - **Pie Chart** → Show regional contribution to total sales.  
+   - **Line Chart** → Show monthly sales trend for each region.  
+3. Added chart titles, axis labels, and data labels for clarity.  
+
+---
+
+## 📈 Output Files
+- [Task2Dataset.xlsx](Task2Dataset.xlsx) — Dataset used for charts  
+- [Task2_ColumnChart.xlsx](Task2_ColumnChart.xlsx) — Column chart (Sales by Region)  
+- [Task2_PieChart.xlsx](Task2_PieChart.xlsx) — Pie chart (Regional Contribution)  
+- [Task2_LineChart.xlsx](Task2_LineChart.xlsx) — Line chart (Monthly Sales Trend)  
+
+---
+
+## 📢 Key Insights
+- **Column Chart:** North region generated the highest total sales (9800), almost double East (5200).  
+- **Pie Chart:** North contributes the largest share (~43%), South follows (~32%), East has the least (~23%).  
+- **Line Chart:** Sales are increasing steadily each month across all regions, with June being the peak month for all.  
+
+---
+
+## ✅ Conclusion
+This analysis highlights that the **North region is the top performer** with strong and consistent sales growth. South is moderate, while East lags behind. Trend analysis suggests that all regions are experiencing steady growth month over month.
+
+---
+
+## 📁 Files in this folder
+- `Task2Dataset.xlsx` — Contains dataset  
+- `Task2_ColumnChart.xlsx` — Column chart output  
+- `Task2_PieChart.xlsx` — Pie chart output  
+- `Task2_LineChart.xlsx` — Line chart output  
+- `README.md` — Task explanation and insights
